@@ -22,8 +22,16 @@ export function ClientesPortfolio() {
   const [tocando, setTocando] = useState(false);
   const [progresso, setProgresso] = useState(0);
   const [tempoAtual, setTempoAtual] = useState('0:00');
+  const [duracaoTexto, setDuracaoTexto] = useState('0:00');
   const [avisoSemMp3, setAvisoSemMp3] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  const formatarTempo = (segundos: number) => {
+    if (!Number.isFinite(segundos) || segundos < 0) return '0:00';
+    const min = Math.floor(segundos / 60);
+    const seg = Math.floor(segundos % 60);
+    return `${min}:${String(seg).padStart(2, '0')}`;
+  };
 
   const lista =
     filtro === 'todos'
@@ -35,11 +43,16 @@ export function ClientesPortfolio() {
     if (!audio) return;
 
     const atualizarTempo = () => {
-      const duracao = audio.duration || 1;
-      setProgresso(Math.min(100, (audio.currentTime / duracao) * 100));
-      const min = Math.floor(audio.currentTime / 60);
-      const seg = Math.floor(audio.currentTime % 60);
-      setTempoAtual(`${min}:${String(seg).padStart(2, '0')}`);
+      const duracao = audio.duration || 0;
+      setProgresso(duracao > 0 ? Math.min(100, (audio.currentTime / duracao) * 100) : 0);
+      setTempoAtual(formatarTempo(audio.currentTime));
+      if (duracao > 0) setDuracaoTexto(formatarTempo(duracao));
+    };
+
+    const aoCarregarMetadados = () => {
+      if (audio.duration && Number.isFinite(audio.duration)) {
+        setDuracaoTexto(formatarTempo(audio.duration));
+      }
     };
 
     const aoTerminar = () => {
@@ -49,12 +62,27 @@ export function ClientesPortfolio() {
     };
 
     audio.addEventListener('timeupdate', atualizarTempo);
+    audio.addEventListener('loadedmetadata', aoCarregarMetadados);
     audio.addEventListener('ended', aoTerminar);
     return () => {
       audio.removeEventListener('timeupdate', atualizarTempo);
+      audio.removeEventListener('loadedmetadata', aoCarregarMetadados);
       audio.removeEventListener('ended', aoTerminar);
     };
   }, []);
+
+  function pularNaBarra(e: React.MouseEvent<HTMLDivElement>) {
+    const audio = audioRef.current;
+    if (!audio || !audio.duration || !Number.isFinite(audio.duration)) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    const proporcao = Math.max(
+      0,
+      Math.min(1, (e.clientX - rect.left) / rect.width)
+    );
+    audio.currentTime = proporcao * audio.duration;
+    setProgresso(proporcao * 100);
+    setTempoAtual(formatarTempo(audio.currentTime));
+  }
 
   function selecionarFaixa(trabalho: TrabalhoCliente) {
     if (!trabalho.audio) {
@@ -263,14 +291,25 @@ export function ClientesPortfolio() {
                   <Play className="w-4 h-4 fill-current ml-0.5" />
                 )}
               </button>
-              <div className="flex-1 h-1.5 bg-white/15 rounded-full overflow-hidden">
-                <div
-                  className="h-full bg-gradient-to-r from-jr-red to-rose-400 transition-all duration-200"
-                  style={{ width: `${progresso}%` }}
-                />
+              <div
+                role="slider"
+                tabIndex={0}
+                aria-label="Progresso da música"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={Math.round(progresso)}
+                onClick={pularNaBarra}
+                className="flex-1 py-2 cursor-pointer group"
+              >
+                <div className="h-2 bg-white/15 rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-gradient-to-r from-jr-red to-rose-400 transition-all duration-150"
+                    style={{ width: `${progresso}%` }}
+                  />
+                </div>
               </div>
-              <span className="text-xs font-mono text-zinc-400 tabular-nums">
-                {tempoAtual}
+              <span className="text-xs font-mono text-zinc-400 tabular-nums shrink-0">
+                {tempoAtual} / {duracaoTexto}
               </span>
             </div>
 
