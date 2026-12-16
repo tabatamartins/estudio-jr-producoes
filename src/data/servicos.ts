@@ -1,5 +1,5 @@
 // ============================================================================
-// Conteúdo da Página Inicial (/) — Slideshow, 9 Serviços e 3 Vídeos do YouTube
+// Conteúdo da Página Inicial (/) — Slideshow Original (10 fotos), 9 Serviços e 3 Vídeos
 // ============================================================================
 
 export interface SlideHero {
@@ -20,26 +20,57 @@ export interface VideoYouTube {
   titulo: string;
 }
 
+// 10 fotos oficiais do slideshow original do Estúdio JR Produções
 export const SLIDES_HERO: SlideHero[] = [
   {
-    imagem: '/images/hero-estudio-og.jpg',
-    legenda: 'Sala Principal • Sumaré - SP',
-    alt: 'Sala principal do Estúdio JR Produções em Sumaré - SP',
+    imagem: '/images/slides/slide-01.jpg',
+    legenda: '“O Ótimo Ainda Não É O Suficiente” • Sumaré - SP',
+    alt: 'Estúdio JR Produções — O ótimo ainda não é o suficiente',
   },
   {
-    imagem: '/images/bg-studios-hero.jpg',
-    legenda: 'Isolamento e Tratamento Acústico Padrão Internacional',
-    alt: 'Sala técnica com tratamento acústico do Estúdio JR Produções',
+    imagem: '/images/slides/slide-02.jpg',
+    legenda: 'Equipamentos de Ponta • Mesa & Produção',
+    alt: 'Equipamentos de ponta no Estúdio JR Produções',
   },
   {
-    imagem: '/images/studios-preamps-focusrite.jpg',
-    legenda: 'Pré-Amps Focusrite ISA 220 & 428 • Tecnologia de Ponta',
-    alt: 'Pré-amplificadores Focusrite ISA 220 e 428 do Estúdio JR',
+    imagem: '/images/slides/slide-03.jpg',
+    legenda: 'Equipamentos de Ponta • Outboard Analógico',
+    alt: 'Outboard gear e pré-amplificadores do Estúdio JR',
   },
   {
-    imagem: '/images/bg-rates-hero.jpg',
-    legenda: 'Gravação, Produção Musical e Audiovisual desde 2013',
-    alt: 'Ambiente de gravação e produção musical do Estúdio JR',
+    imagem: '/images/slides/slide-04.jpg',
+    legenda: 'Equipamentos de Ponta • Estação Pro Tools HD',
+    alt: 'Estação de gravação profissional do Estúdio JR',
+  },
+  {
+    imagem: '/images/slides/slide-05.jpg',
+    legenda: 'Microfones de Referência • Neumann, Telefunken & AKG',
+    alt: 'Microfones condensadores e valvulados do Estúdio JR',
+  },
+  {
+    imagem: '/images/slides/slide-06.jpg',
+    legenda: 'Microfones • Captação Vocal & Instrumental',
+    alt: 'Microfones de estúdio para captação vocal e instrumental',
+  },
+  {
+    imagem: '/images/slides/slide-07.jpg',
+    legenda: 'Instrumentos • Violões, Guitarras & Bateria Yamaha 80’s',
+    alt: 'Instrumentos musicais disponíveis no Estúdio JR',
+  },
+  {
+    imagem: '/images/slides/slide-08.jpg',
+    legenda: 'Instrumentos • Timbre Autêntico em Cada Gravação',
+    alt: 'Coleção de instrumentos do Estúdio JR Produções',
+  },
+  {
+    imagem: '/images/slides/slide-09.jpg',
+    legenda: 'Sala A • Isolamento e Tratamento Acústico Internacional',
+    alt: 'Sala A de gravação do Estúdio JR Produções',
+  },
+  {
+    imagem: '/images/slides/slide-10.jpg',
+    legenda: 'Sala B • Conforto e Precisão Acústica',
+    alt: 'Sala B do Estúdio JR Produções',
   },
 ];
 

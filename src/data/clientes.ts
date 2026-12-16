@@ -1,7 +1,5 @@
 // ============================================================================
-// Página Clientes (/clients) — Os 20 trabalhos reais do Estúdio JR
-// Para ativar o áudio real de cada trabalho, salve os MP3s em public/audio/
-// e preencha o campo `audio` abaixo (ex.: '/audio/01-chico-amado.mp3').
+// Página Clientes (/clients) — Os 20 trabalhos reais do Estúdio JR com MP3s
 // ============================================================================
 
 export type CategoriaCliente = 'sertanejo' | 'gospel' | 'solo' | 'jingle';
@@ -28,6 +26,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/01-chico-amado.jpg',
+    audio: '/audio/01-chico-amado.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -37,6 +36,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/02-durval-davi.jpg',
+    audio: '/audio/02-durval-davi.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -46,6 +46,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/03-gerson-rufino.png',
+    audio: '/audio/03-gerson-rufino.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -55,6 +56,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/04-karina-varjao.jpg',
+    audio: '/audio/04-karina-varjao.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -64,6 +66,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/05-jack-willian.jpg',
+    audio: '/audio/05-jack-willian.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -73,6 +76,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/06-ze-gabriel-rafael.jpg',
+    audio: '/audio/06-ze-gabriel-rafael.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -82,6 +86,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/07-pompeu-pompeia.jpg',
+    audio: '/audio/07-pompeu-pompeia.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -91,6 +96,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'solo',
     foto: '/images/clientes/08-natalia-araujo.jpg',
+    audio: '/audio/08-natalia-araujo.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -100,6 +106,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Base / Ed. Voz / Mix / Master • Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/09-paulo-andre.jpg',
+    audio: '/audio/09-paulo-andre.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -109,6 +116,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'jingle',
     foto: '/images/clientes/10-ana-perugini.png',
+    audio: '/audio/10-ana-perugini.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -118,6 +126,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Violões / Percussões / 2ª Voz / Ed. Voz / Mix / Master: JR',
     categoria: 'gospel',
     foto: '/images/clientes/11-edvan-cardoso.jpg',
+    audio: '/audio/11-edvan-cardoso.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -127,6 +136,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/12-beto-menon.jpg',
+    audio: '/audio/12-beto-menon.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -136,6 +146,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR (Prêmio Melhor Produtor 2012)',
     categoria: 'sertanejo',
     foto: '/images/clientes/13-ana-paula-aragana.jpg',
+    audio: '/audio/13-ana-paula-aragana.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -145,6 +156,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/14-ademir-vaz.jpg',
+    audio: '/audio/14-ademir-vaz.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -154,6 +166,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Captação / Mix / Master: JR',
     categoria: 'gospel',
     foto: '/images/clientes/15-coral-leumin.jpg',
+    audio: '/audio/15-coral-leumin.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -163,6 +176,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/16-quarteto-elleas.jpg',
+    audio: '/audio/16-quarteto-elleas.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -172,6 +186,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'gospel',
     foto: '/images/clientes/17-cicero-morais.jpg',
+    audio: '/audio/17-cicero-morais.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -181,6 +196,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/18-lucas-joao-pedro.jpg',
+    audio: '/audio/18-lucas-joao-pedro.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -190,6 +206,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Produção Musical: JR',
     categoria: 'sertanejo',
     foto: '/images/clientes/19-moda-universitaria.jpg',
+    audio: '/audio/19-moda-universitaria.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
   {
@@ -199,6 +216,7 @@ export const TRABALHOS_CLIENTES: TrabalhoCliente[] = [
     creditos: 'Ed. Voz / Mix / Master: JR',
     categoria: 'gospel',
     foto: '/images/clientes/20-simone-reis.jpg',
+    audio: '/audio/20-simone-reis.mp3',
     youtubeUrl: PLAYLIST_YOUTUBE_CLIENTES,
   },
 ];

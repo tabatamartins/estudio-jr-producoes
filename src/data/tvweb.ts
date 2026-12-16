@@ -1,7 +1,6 @@
 // ============================================================================
 // Página TV Web JR (/rádio-estúdio-jr)
-// Cole a URL oficial do player LogicaHost na variável NEXT_PUBLIC_TVWEB_IFRAME_URL
-// (no .env.local / Vercel) ou diretamente em `playerIframeUrlPadrao` abaixo.
+// Player oficial da LogicaHost extraído do site atual (100% fora do Wix).
 // ============================================================================
 
 export const DADOS_TVWEB = {
@@ -11,6 +10,7 @@ export const DADOS_TVWEB = {
   imagemFundoVinil: '/images/bg-tvweb-vinil.jpg',
   linkGooglePlay:
     'https://play.google.com/store/apps/details?id=com.logicahost.radiotvjr',
-  // Quando exportar o código da LogicaHost do painel Wix, basta colocar a URL do iframe aqui ou no .env.local
-  playerIframeUrlPadrao: process.env.NEXT_PUBLIC_TVWEB_IFRAME_URL || '',
+  playerIframeUrlPadrao:
+    process.env.NEXT_PUBLIC_TVWEB_IFRAME_URL ||
+    'https://player.logicahost.com.br/player.php?player=1830',
 };

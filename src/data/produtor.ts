@@ -1,6 +1,11 @@
 // ============================================================================
-// Página do Produtor (/produtor) — Biografia de Julian Ribeiro e Galeria
+// Página do Produtor (/produtor) — Biografia de Julian Ribeiro e Galeria (29 fotos)
 // ============================================================================
+
+export interface FotoAmigo {
+  imagem: string;
+  legenda: string;
+}
 
 export const DADOS_PRODUTOR = {
   nomeCompleto: 'Emerson Carlos Ribeiro',
@@ -25,6 +30,36 @@ export const DADOS_PRODUTOR = {
   destaqueComposicao:
     'Nesse mesmo ano, uma de suas canções, intitulada “Robinhood da Paixão”, foi gravada pela dupla Hugo Pena & Gabriel, alcançando as paradas de sucesso nacional. Essa mesma canção veio a ser gravada também em 2013 no DVD Ousadia e Alegria do consagrado cantor Thiaguinho (ex-Exaltasamba).',
 
-  // Adicione aqui as fotos exportadas da galeria "Julian Ribeiro e Amigos" em public/images/amigos/
-  galeriaAmigos: [] as { imagem: string; legenda: string }[],
+  // Todas as 29 fotos históricas da galeria "Julian Ribeiro e Amigos"
+  galeriaAmigos: [
+    { imagem: '/images/amigos/amigo-01.jpeg', legenda: 'Rodrigo Rocha e Raphael' },
+    { imagem: '/images/amigos/amigo-02.jpeg', legenda: 'Rapha e Julian' },
+    { imagem: '/images/amigos/amigo-03.jpg', legenda: 'Clientes no Estúdio JR' },
+    { imagem: '/images/amigos/amigo-04.jpg', legenda: 'Julian Ribeiro, Zé Gabriel e Rafael' },
+    { imagem: '/images/amigos/amigo-05.jpg', legenda: 'Julian Ribeiro, Daniel e José Camilo' },
+    { imagem: '/images/amigos/amigo-06.jpg', legenda: 'Bastidores de Gravação' },
+    { imagem: '/images/amigos/amigo-07.jpg', legenda: 'Bastidores de Produção' },
+    { imagem: '/images/amigos/amigo-08.jpg', legenda: 'Julian Ribeiro e Manoel N. Pinto' },
+    { imagem: '/images/amigos/amigo-09.jpg', legenda: 'Pedro e Julian Ribeiro' },
+    { imagem: '/images/amigos/amigo-10.jpg', legenda: 'Zé Rico, Paulo Sérgio, Milionário e Ju' },
+    { imagem: '/images/amigos/amigo-11.jpg', legenda: 'Ju, Teodoro, Paulo Sérgio e Sampaio' },
+    { imagem: '/images/amigos/amigo-12.jpg', legenda: 'Maurício, Mauri e Julian' },
+    { imagem: '/images/amigos/amigo-13.jpg', legenda: 'João Mineiro, Julian e Mariano' },
+    { imagem: '/images/amigos/amigo-14.jpg', legenda: 'Chico Amado e Julian Ribeiro' },
+    { imagem: '/images/amigos/amigo-15.jpg', legenda: 'Tinoco, Ju, Paulo Sérgio e Tinoquinho' },
+    { imagem: '/images/amigos/amigo-16.jpg', legenda: 'Eliezer, Melk, Ju e Samuel Fagundes' },
+    { imagem: '/images/amigos/amigo-17.jpg', legenda: 'Julian e Dep. Federal Ana Perugini' },
+    { imagem: '/images/amigos/amigo-18.jpg', legenda: 'Show — Paulo Sérgio e Julian' },
+    { imagem: '/images/amigos/amigo-19.jpg', legenda: 'Gerson Rufino e Julian Ribeiro' },
+    { imagem: '/images/amigos/amigo-20.jpg', legenda: 'Jeann Generoso, Ju Ribeiro e Junior' },
+    { imagem: '/images/amigos/amigo-21.jpg', legenda: 'Lucas, Ju Ribeiro e João Pedro' },
+    { imagem: '/images/amigos/amigo-22.jpg', legenda: 'Gravação de Cordas (Equipe)' },
+    { imagem: '/images/amigos/amigo-23.jpg', legenda: 'Adilson Pascoallini e Julian Ribeiro' },
+    { imagem: '/images/amigos/amigo-24.jpg', legenda: 'Julian, Lau e Albino Infantozzi' },
+    { imagem: '/images/amigos/amigo-25.jpg', legenda: 'Thalita Diz, Malu Martins e Ju' },
+    { imagem: '/images/amigos/amigo-26.jpg', legenda: 'Julian Ribeiro e André Ramalho' },
+    { imagem: '/images/amigos/amigo-27.jpg', legenda: 'Gravação de Base — Estúdio Mosh SP' },
+    { imagem: '/images/amigos/amigo-28.jpg', legenda: 'Gravação de Base — Estúdio Mosh SP' },
+    { imagem: '/images/amigos/amigo-29.jpg', legenda: 'Masterização com Walter Lima no Estúdio Mosh' },
+  ] as FotoAmigo[],
 };

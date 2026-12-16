@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SITE_CONFIG } from '@/data/site';
 import { DADOS_PRODUTOR } from '@/data/produtor';
+import { GaleriaAmigos } from '@/components/GaleriaAmigos';
 
 export const metadata: Metadata = {
   title: 'Estúdio JR Produções | Produtor | Sumaré - SP | Brasil',
@@ -104,22 +105,7 @@ export default function ProdutorPage() {
             </div>
 
             {DADOS_PRODUTOR.galeriaAmigos.length > 0 ? (
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {DADOS_PRODUTOR.galeriaAmigos.map((foto, i) => (
-                  <figure
-                    key={i}
-                    className="studio-card rounded-2xl overflow-hidden aspect-square"
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={foto.imagem}
-                      alt={foto.legenda}
-                      loading="lazy"
-                      className="w-full h-full object-cover"
-                    />
-                  </figure>
-                ))}
-              </div>
+              <GaleriaAmigos fotos={DADOS_PRODUTOR.galeriaAmigos} />
             ) : (
               <div className="glass-panel rounded-2xl p-10 text-center text-sm text-zinc-400">
                 Galeria fotográfica <strong>“Julian Ribeiro e Amigos”</strong>{' '}
