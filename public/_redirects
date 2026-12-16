@@ -1,0 +1,18 @@
+# Redirecionamentos 301 permanentes (preservação de 13 anos de SEO — elimina duplicidade /en/* e página órfã)
+/en / 301
+/en/ / 301
+/en/studios /studios 301
+/en/rates /rates 301
+/en/produtor /produtor 301
+/en/clients /clients 301
+/en/r%C3%A1dio-est%C3%BAdio-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/en/rádio-estúdio-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/c%C3%B3pia-web-r%C3%A1dio-tv-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/cópia-web-rádio-tv-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/en/c%C3%B3pia-web-r%C3%A1dio-tv-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/en/cópia-web-rádio-tv-jr /r%C3%A1dio-est%C3%BAdio-jr 301
+/en/* / 301
+
+# Rewrite 200 mantendo a URL oficial acentuada (/rádio-estúdio-jr) sem mudar o endereço no navegador
+/r%C3%A1dio-est%C3%BAdio-jr /radio-estudio-jr 200
+/rádio-estúdio-jr /radio-estudio-jr 200

@@ -1,12 +1,12 @@
-# Estúdio JR Produções — Site Oficial (Next.js)
+# Estúdio JR Produções — Site Oficial (Next.js + Cloudflare Pages)
 
-Site institucional oficial do **Estúdio JR Produções** (`https://www.estudiojrproducoes.com.br`), migrado do Wix para **Next.js + React + TypeScript + Tailwind CSS**, mantendo 100% do domínio, das rotas oficiais e do SEO de 13 anos no Google, com visual moderno em modo escuro e camadas de segurança de alto nível.
+Site institucional oficial do **Estúdio JR Produções** (`https://www.estudiojrproducoes.com.br`), migrado do Wix para **Next.js + React + TypeScript + Tailwind CSS**, hospedado **100% gratuitamente (inclusive para uso comercial)** no **Cloudflare Pages**, preservando 100% do domínio, das rotas oficiais e do SEO de 13 anos no Google.
 
 ---
 
 ## Como atualizar textos, preços e conteúdo pelo GitHub
 
-Todos os textos, contatos, valores, equipamentos e trabalhos ficam separados na pasta `src/data/`. Basta editar o arquivo desejado direto no GitHub, salvar (*commit*) na branch `main` e a Vercel publica automaticamente:
+Edite qualquer arquivo em `src/data/` direto no GitHub, salve (*commit*) na branch `main` e o **Cloudflare Pages** publica automaticamente:
 
 | Arquivo | O que controla |
 | :--- | :--- |
@@ -20,45 +20,38 @@ Todos os textos, contatos, valores, equipamentos e trabalhos ficam separados na 
 
 ---
 
-## Como ativar os itens exportados do Wix
+## Publicação 100% Gratuita no Cloudflare Pages
 
-1. **Áudios MP3 dos clientes:** salve os arquivos `.mp3` em `public/audio/` e preencha o campo `audio: '/audio/nome-do-arquivo.mp3'` em `src/data/clientes.ts`.
-2. **Fotos "Julian Ribeiro & Amigos":** salve as fotos em `public/images/amigos/` e liste os arquivos no array `galeriaAmigos` em `src/data/produtor.ts`.
-3. **Player da TV Web JR (LogicaHost):** adicione a URL do iframe da LogicaHost na variável de ambiente `NEXT_PUBLIC_TVWEB_IFRAME_URL` (no `.env.local` ou no painel da Vercel).
-
----
-
-## Variáveis de Ambiente (Vercel e Local)
-
-Copie `.env.example` para `.env.local` e cadastre na Vercel em **Project Settings → Environment Variables**:
-
-- `NEXT_PUBLIC_SITE_URL=https://www.estudiojrproducoes.com.br`
-- `RESEND_API_KEY` (chave gratuita em [resend.com](https://resend.com) — até 3.000 e-mails/mês)
-- `CONTACT_TO_EMAIL=contato@estudiojrproducoes.com.br`
-- `CONTACT_FROM_EMAIL="Estúdio JR Site <no-reply@estudiojrproducoes.com.br>"`
-- `NEXT_PUBLIC_TVWEB_IFRAME_URL` (URL oficial do player da LogicaHost)
+1. Acesse https://dash.cloudflare.com → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+2. Selecione o repositório **`tabatamartins/estudio-jr-producoes`**.
+3. Configure o build exatamente assim:
+   - **Production branch:** `main`
+   - **Build command:** `npm run build`
+   - **Build output directory:** `out`
+4. Em **Settings → Environment Variables**, cadastre:
+   - `RESEND_API_KEY` (chave gratuita em [resend.com](https://resend.com) — até 3.000 e-mails/mês)
+   - `CONTACT_TO_EMAIL=contato@estudiojrproducoes.com.br`
+   - `CONTACT_FROM_EMAIL=Estúdio JR Site <no-reply@estudiojrproducoes.com.br>`
+   - `NEXT_PUBLIC_TVWEB_IFRAME_URL` (URL do player LogicaHost da TV Web JR)
+5. O formulário `/api/contato` funciona automaticamente via `functions/api/contato.ts` (Cloudflare Pages Functions — gratuito até 100.000 envios/dia).
 
 ---
 
-## Virada de Domínio Segura na Locaweb (Sem Mexer nos E-mails)
+## Virada do Domínio Oficial (`www.estudiojrproducoes.com.br`) sem Mexer nos E-mails da Locaweb
 
-O domínio `estudiojrproducoes.com.br` e as contas de e-mail (`contato@`, `julian@`, `gustavo@`) ficam na **Locaweb**.
+O domínio `estudiojrproducoes.com.br` e os 3 e-mails (`contato@`, `julian@`, `gustavo@`) ficam na **Locaweb**.
 
-1. Na Vercel, adicione `www.estudiojrproducoes.com.br` (principal) e `estudiojrproducoes.com.br` (redirecionando `301` para `www`).
+1. No projeto do Cloudflare Pages → **Custom domains** → adicione **`www.estudiojrproducoes.com.br`**.
 2. Na **Zona de DNS da Locaweb**, atualize **somente**:
-   - Registro `A` (`@`) → IP informado pela Vercel (ex.: `76.76.21.21`)
-   - Registro `CNAME` (`www`) → `cname.vercel-dns.com`
-3. **NÃO altere nem apague nenhum registro `MX`, `SPF/TXT` ou subdomínio de e-mail da Locaweb.**
-4. Após o HTTPS ficar ativo na Vercel, envie `https://www.estudiojrproducoes.com.br/sitemap.xml` no **Google Search Console**.
+   - Registro `CNAME` (`www`) → `<seu-projeto>.pages.dev` (endereço informado pela Cloudflare)
+   - Para o domínio raiz (`estudiojrproducoes.com.br` sem `www`) redirecionar para `www.estudiojrproducoes.com.br`: use o redirecionamento web da Locaweb ou gerencie o DNS gratuito na Cloudflare copiando **todos os registros `MX` e `TXT/SPF` da Locaweb sem alteração**.
+3. **NÃO apague nem altere nenhum registro `MX` ou `SPF/TXT` de e-mail da Locaweb.**
+4. Com o HTTPS ativo, envie `https://www.estudiojrproducoes.com.br/sitemap.xml` no **Google Search Console**.
 
 ---
 
-## Comandos Locais
-
-```bash
-npm install
-npm run dev       # Desenvolvimento em http://localhost:3000
-npm run typecheck # Verificação estrita TypeScript
-npm run build     # Build de produção
-npm run start     # Servidor de produção local
-```
+## Segurança de Alto Nível Aplicada
+- **Superfície mínima:** 6 páginas 100% estáticas (zero banco de dados, zero `/admin`, zero plugins).
+- **Cabeçalhos nota A+:** configurados na borda em `public/_headers` (HSTS, CSP, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`).
+- **Formulário Edge blindado:** `functions/api/contato.ts` com validação rígida, anti-XSS, honeypot, Rate Limit por IP e suporte a Cloudflare Turnstile.
+- **Proteção DDoS & SSL/TLS 1.3:** nativos e gratuitos na Cloudflare.
