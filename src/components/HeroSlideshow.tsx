@@ -35,31 +35,31 @@ export function HeroSlideshow() {
       <div className="absolute inset-0 bg-gradient-to-r from-[#09090c] via-[#09090c]/75 to-[#09090c]/30" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#09090c] via-transparent to-[#09090c]/60" />
 
-      <div className="jr-container relative z-10 pt-14 pb-10 sm:pt-20 sm:pb-14 flex-1 flex flex-col justify-center">
-        <div className="max-w-3xl space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-5">
-            {/* Logo real preservada */}
+      <div className="jr-container relative z-10 pt-12 pb-10 sm:pt-20 sm:pb-14 flex-1 flex flex-col justify-center">
+        <div className="max-w-3xl space-y-6 text-center sm:text-left mx-auto sm:mx-0">
+          <div className="flex flex-col items-center sm:flex-row sm:items-center gap-4 sm:gap-5">
+            {/* Logo branca oficial (feita para fundo escuro) com proporção travada no celular */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/logo-principal.png"
+              src="/images/logo-branco.png"
               alt="Logo Estúdio JR Produções"
               width={132}
-              height={136}
-              className="h-28 sm:h-32 w-auto drop-shadow-[0_12px_28px_rgba(0,0,0,0.85)]"
+              height={120}
+              className="h-24 sm:h-32 w-auto object-contain shrink-0 drop-shadow-[0_12px_28px_rgba(0,0,0,0.85)]"
             />
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/15 border border-red-500/30 text-[11px] font-bold uppercase tracking-[0.2em] text-red-400 mb-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-jr-red animate-pulse" />
                 Desde {SITE_CONFIG.anoFundacao} • {SITE_CONFIG.cidade}
               </div>
-              <h1 className="font-display text-4xl sm:text-6xl font-black tracking-tight text-white leading-[1.03]">
+              <h1 className="font-display text-3xl sm:text-6xl font-black tracking-tight text-white leading-[1.05]">
                 ESTÚDIO J<span className="text-jr-red">R</span>
                 <br className="sm:hidden" /> PRODUÇÕES
               </h1>
             </div>
           </div>
 
-          <p className="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-2xl">
+          <p className="text-sm sm:text-lg text-zinc-300 leading-relaxed max-w-2xl mx-auto sm:mx-0">
             Gravação, produção musical e audiovisual com isolamento acústico de
             padrão internacional e equipamentos consagrados.{' '}
             <span className="text-white font-semibold">
@@ -67,16 +67,16 @@ export function HeroSlideshow() {
             </span>
           </p>
 
-          <div className="flex flex-wrap items-center gap-3 pt-1">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 pt-1">
             <a
               href="#anchor4"
-              className="px-8 py-4 rounded-xl jr-btn-red text-white font-bold text-xs sm:text-sm uppercase tracking-[0.14em]"
+              className="px-7 sm:px-8 py-3.5 sm:py-4 rounded-xl jr-btn-red text-white font-bold text-xs sm:text-sm uppercase tracking-[0.14em]"
             >
               Agende uma Visita
             </a>
             <Link
               href={SITE_CONFIG.rotas.rates}
-              className="px-6 py-4 rounded-xl glass-panel hover:bg-white/10 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition"
+              className="px-6 py-3.5 sm:py-4 rounded-xl glass-panel hover:bg-white/10 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition"
             >
               Consultar Valores
             </Link>

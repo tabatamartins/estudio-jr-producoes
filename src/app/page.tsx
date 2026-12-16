@@ -163,14 +163,15 @@ export default function HomePage() {
                 href={SITE_CONFIG.rotas.studios}
                 className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] studio-card rounded-2xl p-3.5 text-left group"
               >
-                <div className="aspect-[16/11] rounded-xl overflow-hidden bg-zinc-900 mb-3.5">
+                <div className="relative aspect-[16/11] rounded-xl overflow-hidden bg-zinc-900 mb-3.5">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={eq.imagem}
                     alt={eq.placa}
                     loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                    className="w-full h-full object-cover brightness-90 contrast-105 group-hover:brightness-100 group-hover:scale-105 transition duration-700"
                   />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15" />
                 </div>
 
                 <div className="rack-plate rounded-lg px-3.5 py-2.5 flex items-center justify-between gap-2">
@@ -213,7 +214,7 @@ export default function HomePage() {
                 <div className="accent-bar mt-3" />
                 <p className="text-sm text-zinc-300 mt-4 leading-relaxed">
                   Agende sua visita ou solicite um orçamento pelo WhatsApp,
-                  telefone, e-mail ou preenchendo o formulário ao lado.
+                  telefone, e-mail ou preenchendo o formulário.
                 </p>
               </div>
 

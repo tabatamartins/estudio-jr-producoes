@@ -38,7 +38,7 @@ export function YouTubeLiteGrid() {
                     src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
                     alt={video.titulo}
                     loading="lazy"
-                    className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-500"
+                    className="w-full h-full object-cover scale-[1.35] opacity-85 group-hover:opacity-100 group-hover:scale-[1.42] transition duration-500"
                   />
                   <div className="absolute inset-0 bg-black/35 group-hover:bg-black/20 transition flex items-center justify-center">
                     <span className="w-16 h-16 rounded-full jr-btn-red text-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition">

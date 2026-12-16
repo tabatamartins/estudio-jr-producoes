@@ -5,7 +5,7 @@ export function Footer() {
   const anoAtual = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#060608] border-t border-white/10 pt-12 pb-8 text-zinc-400 text-xs">
+    <footer className="bg-[#060608] border-t border-white/10 pt-12 pb-24 sm:pb-8 text-zinc-400 text-xs">
       <div className="jr-container">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/10 items-center">
           <div className="md:col-span-5 flex items-center gap-4">
