@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #09090c;
+    color: #f4f4f6;
+  }
+
+  body {
+    background-color: #09090c;
+    color: #f4f4f6;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.jr-container {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.jr-btn-red {
+  background: linear-gradient(135deg, #ed1c24 0%, #c81017 100%);
+  box-shadow: 0 10px 28px -6px rgba(237, 28, 36, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.jr-btn-red:hover {
+  background: linear-gradient(135deg, #ff2b33 0%, #dc141c 100%);
+  box-shadow: 0 14px 34px -4px rgba(237, 28, 36, 0.65);
+  transform: translateY(-1px);
+}
+
+.glass-panel {
+  background: rgba(18, 18, 24, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.studio-card {
+  background: linear-gradient(
+    180deg,
+    rgba(26, 26, 33, 0.92) 0%,
+    rgba(16, 16, 21, 0.96) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.28s ease, border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.studio-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(237, 28, 36, 0.5);
+  box-shadow: 0 20px 40px -16px rgba(0, 0, 0, 0.8),
+    0 0 24px -10px rgba(237, 28, 36, 0.35);
+}
+
+/* Plaquinha metálica estilo rack analógico (alumínio escovado dark) */
+.rack-plate {
+  position: relative;
+  background: repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(180deg, #3c3c46 0%, #24242b 52%, #1b1b21 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 8px 18px rgba(0, 0, 0, 0.6);
+  letter-spacing: 0.16em;
+}
+
+.rack-screw {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #a1a1aa, #27272a);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.8);
+}
+
+.cinema-strip {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.cinema-strip::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #09090c 0%,
+    rgba(9, 9, 12, 0.72) 18%,
+    rgba(9, 9, 12, 0.76) 82%,
+    #09090c 100%
+  );
+  backdrop-filter: blur(3px);
+  z-index: 0;
+}
+
+.cinema-strip > * {
+  position: relative;
+  z-index: 1;
+}
+
+.accent-bar {
+  width: 56px;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #ed1c24, #ff6b70);
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.07);
+  }
+}
+
+.hero-img-anim {
+  animation: kenBurns 12s ease-in-out infinite alternate;
+}
+
+@keyframes eqPulse {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eqPulse 0.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-img-anim,
+  .eq-bar {
+    animation: none;
+  }
+}
