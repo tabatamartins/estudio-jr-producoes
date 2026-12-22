@@ -30,15 +30,12 @@ export default function StudiosPage() {
               className="h-28 sm:h-32 w-auto drop-shadow-2xl"
             />
             <div className="text-center sm:text-left">
-              <div className="text-xs font-bold uppercase tracking-[0.22em] text-jr-red">
-                Desde {SITE_CONFIG.anoFundacao} • {SITE_CONFIG.cidade}
-              </div>
-              <h1 className="font-display text-4xl sm:text-5xl font-black text-white mt-1">
+              <h1 className="font-display text-4xl sm:text-5xl font-black text-white">
                 O ESTÚDIO <span className="text-jr-red">JR</span>
               </h1>
-              <div className="mt-2 inline-block px-3.5 py-1 rounded-full bg-red-600/15 border border-red-500/35 text-xs font-bold text-red-300">
+              <p className="mt-2 text-sm sm:text-base font-semibold text-red-400">
                 Nosso Lema: “{SITE_CONFIG.lema}”
-              </div>
+              </p>
             </div>
           </div>
 

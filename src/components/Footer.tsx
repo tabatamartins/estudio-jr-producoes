@@ -42,13 +42,6 @@ export function Footer() {
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <a
-                href={SITE_CONFIG.contato.telefoneFixoHref}
-                className="text-zinc-200 hover:text-white transition"
-              >
-                {SITE_CONFIG.contato.telefoneFixoExibicao}
-              </a>
-              <span className="text-zinc-600">•</span>
-              <a
                 href={gerarLinkWhatsApp()}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -64,9 +57,6 @@ export function Footer() {
                 />
                 {SITE_CONFIG.contato.whatsappExibicao}
               </a>
-            </div>
-            <div className="text-zinc-500">
-              Seg–Sex: 08h00 às 22h00 • Sáb: 08h00 às 12h00
             </div>
           </div>
 

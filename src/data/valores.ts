@@ -1,6 +1,6 @@
 // ============================================================================
 // Tabela de Valores (/rates)
-// Edite apenas os valores e descrições abaixo no GitHub para atualizar os preços.
+// Conforme revisão do cliente: Hora de Estúdio R$ 170,00; demais sob cotação.
 // ============================================================================
 
 export interface ItemValor {
@@ -41,7 +41,7 @@ export const LISTA_VALORES: ItemValor[] = [
   },
   {
     titulo: 'Mixagem',
-    preco: 'R$ 300,00',
+    preco: 'Sob cotação',
     unidade: 'por faixa',
     imagem: '/images/rate-mixagem.jpg',
     descricao:
@@ -49,7 +49,7 @@ export const LISTA_VALORES: ItemValor[] = [
   },
   {
     titulo: 'Masterização',
-    preco: 'R$ 200,00',
+    preco: 'Sob cotação',
     unidade: 'por faixa',
     imagem: '/images/rate-masterizacao.jpg',
     descricao:
@@ -57,7 +57,7 @@ export const LISTA_VALORES: ItemValor[] = [
   },
   {
     titulo: 'Edição de Voz',
-    preco: 'R$ 150,00',
+    preco: 'Sob cotação',
     unidade: 'por voz',
     imagem: '/images/rate-edicao-voz.jpg',
     descricao:
@@ -65,16 +65,16 @@ export const LISTA_VALORES: ItemValor[] = [
   },
   {
     titulo: 'Produção de Vídeos',
-    preco: 'R$ 2.000,00',
-    unidade: 'a partir de',
+    preco: 'Sob cotação',
+    unidade: 'projeto audiovisual',
     imagem: '/images/rate-producao-videos.jpg',
     descricao:
       'Produzimos todos os tipos de Audiovisual e videoclipes, do simples ao sofisticado, do institucional (empresarial) ao musical, prezando sempre pela inovação e criatividade para a divulgação de nossos clientes nas mídias e redes sociais.',
   },
   {
     titulo: 'Jingles Eleitorais / Comerciais',
-    preco: 'R$ 3.000,00',
-    unidade: 'a partir de',
+    preco: 'Sob cotação',
+    unidade: 'criação inédita',
     imagem: '/images/servico-jingles.jpg',
     descricao:
       'Nossos Jingles Eleitorais (inéditos) buscam evidenciar o plano político, a vida política e as propostas de trabalho de nossos clientes em sua campanha. Por isso, nosso processo de criação parte sempre de uma entrevista e todos os jingles oferecidos são personalizados e, portanto, inéditos.',

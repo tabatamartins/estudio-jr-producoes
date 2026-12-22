@@ -24,20 +24,20 @@ export function HeroSlideshow() {
 
   return (
     <section className="relative min-h-[580px] sm:min-h-[650px] flex flex-col justify-between overflow-hidden bg-black">
-      {/* Slideshow full-bleed com fotos reais do estúdio */}
+      {/* Slideshow full-bleed com fotos reais do estúdio mais claras e visíveis */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         key={slideAtual.imagem}
         src={slideAtual.imagem}
         alt={slideAtual.alt}
-        className="hero-img-anim absolute inset-0 w-full h-full object-cover opacity-55 transition-opacity duration-700"
+        className="hero-img-anim absolute inset-0 w-full h-full object-cover opacity-80 transition-opacity duration-700"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#09090c] via-[#09090c]/75 to-[#09090c]/30" />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#09090c] via-transparent to-[#09090c]/60" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#09090c]/65 via-[#09090c]/30 to-[#09090c]/15" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#09090c]/80 via-transparent to-[#09090c]/25" />
 
       <div className="jr-container relative z-10 pt-12 pb-10 sm:pt-20 sm:pb-14 flex-1 flex flex-col justify-center">
-        <div className="max-w-3xl space-y-6 text-center sm:text-left mx-auto sm:mx-0">
-          <div className="flex flex-col items-center sm:flex-row sm:items-center gap-4 sm:gap-5">
+        <div className="max-w-5xl space-y-6 text-center sm:text-left mx-auto sm:mx-0">
+          <div className="flex flex-col items-center sm:flex-row sm:items-center gap-4 sm:gap-6">
             {/* Logo branca oficial (feita para fundo escuro) com proporção travada no celular */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -45,22 +45,17 @@ export function HeroSlideshow() {
               alt="Logo Estúdio JR Produções"
               width={132}
               height={120}
-              className="h-24 sm:h-32 w-auto object-contain shrink-0 drop-shadow-[0_12px_28px_rgba(0,0,0,0.85)]"
+              className="h-24 sm:h-28 lg:h-32 w-auto object-contain shrink-0 drop-shadow-[0_12px_28px_rgba(0,0,0,0.85)]"
             />
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/15 border border-red-500/30 text-[11px] font-bold uppercase tracking-[0.2em] text-red-400 mb-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-jr-red animate-pulse" />
-                Desde {SITE_CONFIG.anoFundacao} • {SITE_CONFIG.cidade}
-              </div>
-              <h1 className="font-display text-3xl sm:text-6xl font-black tracking-tight text-white leading-[1.05]">
-                ESTÚDIO J<span className="text-jr-red">R</span>
-                <br className="sm:hidden" /> PRODUÇÕES
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-tight sm:whitespace-nowrap drop-shadow-[0_4px_16px_rgba(0,0,0,0.75)]">
+                ESTÚDIO J<span className="text-jr-red">R</span> PRODUÇÕES
               </h1>
             </div>
           </div>
 
-          <p className="text-sm sm:text-lg text-zinc-300 leading-relaxed max-w-2xl mx-auto sm:mx-0">
-            Gravação, produção musical e audiovisual com isolamento acústico de
+          <p className="text-sm sm:text-lg text-zinc-100 leading-relaxed max-w-2xl mx-auto sm:mx-0 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+            Gravação, produção musical e audiovisual com isolamento acústico
             padrão internacional e equipamentos consagrados.{' '}
             <span className="text-white font-semibold">
               “{SITE_CONFIG.slogan}.”
@@ -76,7 +71,7 @@ export function HeroSlideshow() {
             </a>
             <Link
               href={SITE_CONFIG.rotas.rates}
-              className="px-6 py-3.5 sm:py-4 rounded-xl glass-panel hover:bg-white/10 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition"
+              className="px-6 py-3.5 sm:py-4 rounded-xl glass-panel hover:bg-white/15 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition"
             >
               Consultar Valores
             </Link>
@@ -84,13 +79,8 @@ export function HeroSlideshow() {
         </div>
       </div>
 
-      {/* Controles discretos do slideshow */}
-      <div className="jr-container relative z-10 pb-7 flex flex-wrap items-center justify-between gap-4">
-        <div className="text-xs text-zinc-300 flex items-center gap-2">
-          <span className="w-6 h-[2px] bg-jr-red" />
-          <span>{slideAtual.legenda}</span>
-        </div>
-
+      {/* Controles centralizados do slideshow (sem legenda de texto à esquerda) */}
+      <div className="jr-container relative z-10 pb-7 flex items-center justify-center">
         <div className="flex items-center gap-3">
           <button
             type="button"
@@ -111,7 +101,7 @@ export function HeroSlideshow() {
                 className={`h-1.5 rounded-full transition-all ${
                   i === indice
                     ? 'w-7 bg-jr-red'
-                    : 'w-2 bg-white/35 hover:bg-white/70'
+                    : 'w-2 bg-white/45 hover:bg-white/80'
                 }`}
               />
             ))}

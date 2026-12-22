@@ -1,6 +1,6 @@
 // ============================================================================
 // Equipamentos e Estrutura — Home e página /studios
-// Observação: categoria Vídeo/Câmeras removida conforme solicitação do cliente.
+// Atualizado conforme revisão oficial do Estúdio JR Produções.
 // ============================================================================
 
 export interface CategoriaEquipamentoHome {
@@ -24,25 +24,25 @@ export const EQUIPAMENTOS_HOME: CategoriaEquipamentoHome[] = [
   {
     chave: 'gravadores',
     placa: 'GRAVADORES',
-    resumo: 'Mac Pro Quad • Pro Tools HD • Avid HD I/O 96',
+    resumo: 'Pro Tools HD • Avid HD I/O 96',
     imagem: '/images/equip-gravadores.jpg',
   },
   {
     chave: 'instrumentos',
     placa: 'INSTRUMENTOS',
-    resumo: 'Yamaha 80’s • Taylor • Martin • Gibson • Fender',
+    resumo: 'Yamaha 80’s • Taylor • Takamine • Michael Kelly • Fender',
     imagem: '/images/equip-instrumentos.jpg',
   },
   {
     chave: 'microfones',
     placa: 'MICROFONES',
-    resumo: 'Neumann U87 Ai • Telefunken AK 47 • AKG C414',
+    resumo: 'Neumann U87 Ai • Neumann KM 184 • Sennheiser MD 421 • AKG C414',
     imagem: '/images/equip-microfones.jpg',
   },
   {
     chave: 'outboard',
     placa: 'OUTBOARD GEAR',
-    resumo: 'Millennia STT-1 • Focusrite ISA • Avalon 737',
+    resumo: 'Millennia STT-1 • Focusrite ISA • Focusrite RED 8',
     imagem: '/images/equip-outboard.jpg',
   },
   {
@@ -71,10 +71,6 @@ export const EQUIPAMENTOS_DETALHADOS: BlocoEquipamentoDetalhado[] = [
         descricao: 'Neumann KM 184, Shure SM 81',
       },
       {
-        rotulo: 'Tube Condenser (Valvulados)',
-        descricao: 'Telefunken AK 47, AKG Solid Tube',
-      },
-      {
         rotulo: 'Dinâmicos',
         descricao:
           'Sennheiser MD 421, Sennheiser E604, Sennheiser E835, Shure SM57, AKG D112, Shure Beta 52',
@@ -93,15 +89,15 @@ export const EQUIPAMENTOS_DETALHADOS: BlocoEquipamentoDetalhado[] = [
       {
         rotulo: 'Violões',
         descricao:
-          'Taylor 110, Martin D15, Martin DC1E, Takamine 12 cordas, Giannini Nylon 80’s, Giannini Nylon 90’s',
+          'Taylor 110, Takamine 12 cordas, Giannini Nylon 80’s, Giannini Nylon 90’s',
       },
       {
         rotulo: 'Mandolin',
         descricao: 'Michael Kelly USA',
       },
       {
-        rotulo: 'Guitarras',
-        descricao: 'Gibson Les Paul, Fender Stratocaster USA, Fender Telecaster USA',
+        rotulo: 'Guitarra',
+        descricao: 'Fender Stratocaster USA',
       },
     ],
   },
@@ -110,7 +106,6 @@ export const EQUIPAMENTOS_DETALHADOS: BlocoEquipamentoDetalhado[] = [
     titulo: 'Gravadores',
     imagem: '/images/equip-gravadores.jpg',
     itens: [
-      { rotulo: 'Estação', descricao: 'Mac Pro Quad' },
       {
         rotulo: 'Software',
         descricao: 'Pro Tools HD 8 / 10 e Plug-ins (Waves, Avid, Softube, etc.)',
@@ -127,7 +122,6 @@ export const EQUIPAMENTOS_DETALHADOS: BlocoEquipamentoDetalhado[] = [
       { descricao: 'Focusrite RED 8 Stereo' },
       { descricao: 'Focusrite ISA 220 Stereo (02 Channel Strips)' },
       { descricao: 'Focusrite ISA 428 • Focusrite OctoPre LE' },
-      { descricao: 'Avalon 737 / 747 • Kemper Profiling' },
     ],
   },
   {

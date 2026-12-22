@@ -50,7 +50,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SERVICOS_HOME.map((servico, idx) => (
+            {SERVICOS_HOME.map((servico) => (
               <Link
                 key={servico.titulo}
                 href={servico.href}
@@ -64,10 +64,7 @@ export default function HomePage() {
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111116] via-transparent to-black/20" />
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-black/65 backdrop-blur text-[11px] font-mono text-zinc-300 border border-white/10">
-                    0{idx + 1}
-                  </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111116] via-transparent to-black/15" />
                 </div>
 
                 <div className="p-5 flex items-center justify-between gap-3 flex-1">
@@ -212,9 +209,9 @@ export default function HomePage() {
                   Preparado para gravar?
                 </h2>
                 <div className="accent-bar mt-3" />
-                <p className="text-sm text-zinc-300 mt-4 leading-relaxed">
-                  Agende sua visita ou solicite um orçamento pelo WhatsApp,
-                  telefone, e-mail ou preenchendo o formulário.
+                <p className="text-sm text-zinc-200 mt-4 leading-relaxed">
+                  Agende sua visita, solicite um orçamento pelo WhatsApp,
+                  telefone, e-mail ou preencha o formulário.
                 </p>
               </div>
 
@@ -246,15 +243,6 @@ export default function HomePage() {
               </a>
 
               <div className="space-y-3 text-sm text-zinc-300 pt-1">
-                <div className="flex items-center justify-between py-2 border-b border-white/10">
-                  <span className="text-zinc-400">Telefone Fixo</span>
-                  <a
-                    href={SITE_CONFIG.contato.telefoneFixoHref}
-                    className="font-semibold text-white hover:text-red-400 transition"
-                  >
-                    {SITE_CONFIG.contato.telefoneFixoExibicao}
-                  </a>
-                </div>
                 <div className="flex items-center justify-between py-2 border-b border-white/10 gap-2">
                   <span className="text-zinc-400 shrink-0">E-mail</span>
                   <a

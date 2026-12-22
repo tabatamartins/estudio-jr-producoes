@@ -30,9 +30,12 @@ export default function ProdutorPage() {
         </div>
       </section>
 
-      <section className="bg-jr-bg py-16">
+      <section
+        className="cinema-strip-light py-16"
+        style={{ backgroundImage: "url('/images/slides/slide-09.jpg')" }}
+      >
         <div className="jr-container space-y-16">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="glass-panel rounded-3xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-5">
               <div className="studio-card rounded-3xl p-3 overflow-hidden">
                 {/* eslint-disable-next-line @next/next/no-img-element */}

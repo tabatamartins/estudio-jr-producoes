@@ -99,13 +99,39 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    #09090c 0%,
-    rgba(9, 9, 12, 0.72) 18%,
-    rgba(9, 9, 12, 0.76) 82%,
-    #09090c 100%
+    rgba(9, 9, 12, 0.72) 0%,
+    rgba(9, 9, 12, 0.42) 18%,
+    rgba(9, 9, 12, 0.46) 82%,
+    rgba(9, 9, 12, 0.78) 100%
   );
-  backdrop-filter: blur(3px);
+  backdrop-filter: blur(1px);
   z-index: 0;
+}
+
+.cinema-strip-light {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+.cinema-strip-light::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 22, 0.52) 0%,
+    rgba(18, 18, 24, 0.44) 50%,
+    rgba(14, 14, 19, 0.62) 100%
+  );
+  z-index: 0;
+}
+
+.cinema-strip-light > * {
+  position: relative;
+  z-index: 1;
 }
 
 .cinema-strip > * {
